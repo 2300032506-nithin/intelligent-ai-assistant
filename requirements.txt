@@ -1,0 +1,14 @@
+pypdf
+python-docx
+tqdm
+numpy
+
+sentence-transformers
+faiss-cpu
+
+langchain
+langchain-community
+langchain-text-splitters
+
+streamlit
+ollama
